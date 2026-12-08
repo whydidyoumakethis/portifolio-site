@@ -1,11 +1,13 @@
 <script>
+  import cv from "../assets/cv_masters.pdf?url";
+
   // Replace these placeholders with your details and link destinations.
   let {
     location = "City, Country",
     email = "saud.t.abukhodair@gmail.com",
     linkRows = [
       [
-        { label: "Resume", href: "" },
+        { label: "cv", href: cv },
         { label: "LinkedIn", href: "https://www.linkedin.com/in/saud-abukhodair/" },
         { label: "GitHub", href: "https://github.com/whydidyoumakethis" },
       ],
