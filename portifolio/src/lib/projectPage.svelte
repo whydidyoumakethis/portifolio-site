@@ -2,6 +2,9 @@
   import heroImg from "../assets/hero.png";
 
   let {
+    award = "",
+    link = "",
+    linkLabel = "View source",
     images = [heroImg],
     title = "Project Title",
     body = "",
@@ -14,7 +17,7 @@
   }
 </script>
 
-<div id="container" class="border-b py-6 first:pt-0 sm:py-0">
+<div class="border-b py-6 first:pt-0 sm:py-0 mt-5">
   <div id="col" class="flex flex-row">
     <div id="intro-column" class=" bg-white w-full min-w-0">
       <div id="intro-container" class="flex flex-col gap-4 sm:flex-row sm:gap-0">
@@ -48,9 +51,16 @@
         </div>
         <div class="flex flex-1 min-w-0 flex-col gap-4 sm:gap-0 sm:pl-1.5">
           <div class="grow">
-            <div class="font-bold border-b text-xl sm:text-base">{title}</div>
+            <h2 class="font-bold border-b text-xl sm:text-base">{title}</h2>
+            {#if award}
+              <p class="pt-2 text-sm sm:text-xs font-bold text-purple-800">{award}</p>
+            {/if}
 
             <div class="text-base leading-relaxed text-left pt-3 sm:text-xs sm:leading-normal sm:text-justify sm:pt-3.5">{body}</div>
+            {#if link}
+              <a href={link}
+                class="inline-block my-2 text-sm sm:text-xs underline underline-offset-2 hover:text-purple-800">{linkLabel}</a>
+            {/if}
           </div>
           <div id="content-column" class="">
             <div class="font-bold border-b w-fit sm:w-auto sm:mr-21">Tech used</div>

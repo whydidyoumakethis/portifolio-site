@@ -1,5 +1,5 @@
 <script>
-  import cv from "../assets/cv_masters.pdf?url";
+  import cv from "../assets/SaudAbuKhodairCV.pdf";
 
   // Replace these placeholders with your details and link destinations.
   let {

@@ -16,6 +16,9 @@ import ghosting from "./assets/ghosting-Noghosting.drawio.png"
 import compactTaa from "./assets/taa_compact.drawio.png"
 import motionVectors from "./assets/motion_vector_comp.png"
 
+import fencingDemo from "./assets/bcs_diss_gif.gif"
+import moveAiMocap from "./assets/move.ai_mocap.png"
+
 //house always spins
 
 import catGuy from "./assets/catGuy.png"
@@ -23,6 +26,8 @@ import Casino from "./assets/casino3.png"
 import multi from "./assets/kb24JO.png"
 import main from "./assets/wPvkB_.png"
 
+import chronotrace from "./assets/medium.png"
+import orion from "./assets/orion.jpg"
 
 </script>
 
@@ -52,6 +57,8 @@ import main from "./assets/wPvkB_.png"
         title="KIKI ENGINE"
         body="Built a C++ game engine from scratch as part of a five-person team, with Vulkan rendering, physics, animation, audio, and UI systems. My work included a GLB/glTF asset pipeline and a Blender tagging addon that lets level designers define colliders, triggers, hazards, and spawn points directly in their 3D scenes."
         technologies="Vulkan, C++, Blender, Jolt, Assimp, EnTT, glTF/GLB"
+        linkLabel="View repo"
+        link="https://github.com/Kiki-Engine/kiki"
       />
       
       <Projectpage
@@ -60,11 +67,39 @@ import main from "./assets/wPvkB_.png"
         body="Investigated ways to reduce ghosting in temporal anti-aliasing (TAA) by comparing different history validation methods. I extended KIKI Engine with motion vectors, subpixel camera jitter, and history buffers, creating a TAA pipeline to evaluate how these methods handle data from previous frames."
         technologies="Vulkan, C++, Blender, Jolt, Assimp, EnTT, glTF/GLB"
       />
+      <Projectpage 
+        images={[moveAiMocap, fencingDemo]}
+        title="Bachelors Dissertation"
+        body="How much of a fencer’s movement can you reconstruct from just their head and hands? I built a full-body inverse kinematics system in Unity for VR fencing avatars. It uses those three tracking points to estimate how the avatar’s arms, legs, hips and spine move as the player fences."
+        technologies="Unity, C#"
+        linkLabel="View presentation"
+        link="https://docs.google.com/presentation/d/1ELk-7-RCCofUL002pHSZ7Ffxs-p3cKj6pru8pG1LseI/edit?usp=sharing"
+      />
       <Projectpage
         images={[main, multi, catGuy, Casino]}
         title="The House Always Spins"
         body="Created a game in Godot for Juniper Devs' Super Serious Game Jam with around eight teammates contributing at different stages. I helped bring the team together and maintain a consistent creative vision, contributed 3D models, and wrote roughly a third of the code, including most of the game's AI."
         technologies="Godot, Blender"
+        linkLabel="View itch.io page"
+        link="https://kure-kame.itch.io/the-house-always-spins"
+      />
+      <Projectpage
+        title="Chronotrace"
+        images={[chronotrace]}
+        award="1st overall at GreatUniHack 2024"
+        body="Where does your computer send data while you're away from the keyboard? We built a desktop tool that records incoming and outgoing traffic in the background. Our interactive globe lets you look back through those connections and spot unexpected destinations."
+        technologies="Svelte, JavaScript, Python, FastAPI"
+        linkLabel="View devpost"
+        link="https://devpost.com/software/chronotrace"
+      />
+      <Projectpage
+        title="ORION"
+        images={[orion]}
+        award="Winner of Marshall Wace’s Bridging Worlds challenge at DurHack X"
+        body="We built a fortune teller who might predict the next hill on your hike using IBM’s stock price. ORION finds a historical chart shaped like your data and uses what happened next as your forecast. We modelled and rigged him in Blender for a PS1-era look."
+        technologies="Svelte, Plotly.js, FastAPI, NumPy, scikit-learn, Blender"
+        linkLabel="View devpost"
+        link="https://devpost.com/software/orion-efom8k"
       />
     </div>
   </div>
